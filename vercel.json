@@ -1,0 +1,12 @@
+{
+  "headers": [
+    {
+      "source": "/leads_classificados.json",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=900, s-maxage=900, stale-while-revalidate=600" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Content-Type", "value": "application/json; charset=utf-8" }
+      ]
+    }
+  ]
+}
